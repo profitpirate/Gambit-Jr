@@ -2,9 +2,9 @@
 
 **Classification:** FAILED_FORWARD_EDGE_CERTIFICATION
 **Frozen strategy fingerprint:** `93616ed547c2548f9a554fcc4185e5b4a33736d27dedbe3a7449d88db0506801`
-**Independent batches:** 267
-**Copy-audited batches:** 267
-**Fresh launches:** 801000
+**Independent batches:** 268
+**Copy-audited batches:** 268
+**Fresh launches:** 804000
 
 ## Direct E4-copy cohort
 **Closed:** 574
