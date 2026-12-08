@@ -4287,6 +4287,22 @@
       "non_copy_closed_positions": 0,
       "reentries": 0,
       "trade_events": 307286
+    },
+    {
+      "batch_id": "48155487079",
+      "closed_positions": 1,
+      "commit": "f1210a6e7965ba1b83229e3efeddb8e270ff4552",
+      "copy_audited": true,
+      "direct_copy_closed_positions": 0,
+      "direct_copy_decisions": 0,
+      "direct_copy_filled_candidates": 0,
+      "generated_at_epoch": 1796766709,
+      "launches": 3000,
+      "max_concurrent_positions": 1,
+      "net_pnl_sol": -0.0029266012325643853,
+      "non_copy_closed_positions": 1,
+      "reentries": 0,
+      "trade_events": 210106
     }
   ],
   "copy_audits": {
@@ -45660,6 +45676,90 @@
         "median_source_to_decision_ms": null,
         "median_source_to_fill_ms": null
       }
+    },
+    "48155487079": {
+      "all_v12": {
+        "closed": 1,
+        "losses": 1,
+        "net_pnl_sol": -0.0029266012325643506,
+        "profit_factor": 0.0,
+        "win_rate": 0.0,
+        "wins": 0
+      },
+      "comparison": {
+        "both_won": 0,
+        "closed_trade_capture": null,
+        "decision_recall": null,
+        "direct_copy_closed_positions": 0,
+        "direct_copy_decisions": 0,
+        "direct_copy_filled_candidates": 0,
+        "e4_closed_positions": 0,
+        "extra_direct_copy_mints": [],
+        "extra_non_copy_mints": [
+          "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU"
+        ],
+        "filled_candidate_recall": null,
+        "missed_e4_mints": [],
+        "non_copy_closed_positions": 1,
+        "winner_mint_capture": null
+      },
+      "direct_copy": {
+        "closed": 0,
+        "losses": 0,
+        "net_pnl_sol": 0,
+        "profit_factor": null,
+        "win_rate": null,
+        "wins": 0
+      },
+      "direct_copy_positions": [],
+      "direct_copy_slippage_bps": 9000,
+      "direct_copy_trades": [],
+      "e4": {
+        "closed": 0,
+        "losses": 0,
+        "net_pnl_sol": 0,
+        "profit_factor": null,
+        "win_rate": null,
+        "wins": 0
+      },
+      "fresh_launches": 3000,
+      "latency_ms": 36.0,
+      "missed_direct_copy_fills": [],
+      "non_copy": {
+        "closed": 1,
+        "losses": 1,
+        "net_pnl_sol": -0.0029266012325643506,
+        "profit_factor": 0.0,
+        "win_rate": 0.0,
+        "wins": 0
+      },
+      "non_copy_family_counts": {
+        "v12_elite_creator_quality_launch": 1
+      },
+      "non_copy_positions": [
+        {
+          "entry_cost_sol": 0.03556976007282567,
+          "entry_fdv_usd": 1676.141658956151,
+          "entry_ns": 1796764128768822806,
+          "exit_ns": 1796764188768822806,
+          "failure_exit": false,
+          "first_partial_fraction": null,
+          "gross_pnl_sol": -0.0007017016087760425,
+          "hold_ms": 60000.0,
+          "mint": "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU",
+          "pnl_sol": -0.0029266012325643506,
+          "proceeds_sol": 0.03264315884026132,
+          "sell_count": 1,
+          "size_sol": 0.03508508043880194
+        }
+      ],
+      "source_run": 48155487079,
+      "timing": {
+        "median_decision_to_fill_ms": null,
+        "median_fill_drift_bps": null,
+        "median_source_to_decision_ms": null,
+        "median_source_to_fill_ms": null
+      }
     }
   },
   "direct_copy_positions": {
@@ -64132,6 +64232,21 @@
       "sell_count": 1,
       "size_sol": 0.021639244402227694
     },
+    "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU|1796764128768822806": {
+      "entry_cost_sol": 0.03556976007282567,
+      "entry_fdv_usd": 1676.141658956151,
+      "entry_ns": 1796764128768822806,
+      "exit_ns": 1796764188768822806,
+      "failure_exit": false,
+      "first_partial_fraction": null,
+      "gross_pnl_sol": -0.0007017016087760425,
+      "hold_ms": 60000.0,
+      "mint": "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU",
+      "pnl_sol": -0.0029266012325643506,
+      "proceeds_sol": 0.03264315884026132,
+      "sell_count": 1,
+      "size_sol": 0.03508508043880194
+    },
     "GygAz4nox6EPdEq7qsRHJKhaWPjCkeLEANk3NSk34eGy|1788815813929604870": {
       "entry_cost_sol": 0.035304476914632406,
       "entry_fdv_usd": 5880.388913513407,
@@ -68078,6 +68193,21 @@
       "proceeds_sol": 0.013995999167162128,
       "sell_count": 1,
       "size_sol": 0.021639244402227694
+    },
+    "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU|1796764128768822806": {
+      "entry_cost_sol": 0.03556976007282567,
+      "entry_fdv_usd": 1676.141658956151,
+      "entry_ns": 1796764128768822806,
+      "exit_ns": 1796764188768822806,
+      "failure_exit": false,
+      "first_partial_fraction": null,
+      "gross_pnl_sol": -0.0007017016087760425,
+      "hold_ms": 60000.0,
+      "mint": "GwrJrbvqHoNqPgTuV2U1NxUAkCJx4GDNhFjp4ntPJPRU",
+      "pnl_sol": -0.0029266012325643506,
+      "proceeds_sol": 0.03264315884026132,
+      "sell_count": 1,
+      "size_sol": 0.03508508043880194
     },
     "GypewntsZ2SEHdLLyrUne6C6sFS6xCEN4aKVZhjCfSLm|1791829853302970897": {
       "entry_cost_sol": 0.021942244390121244,
@@ -79095,10 +79225,10 @@
   },
   "strategy_fingerprint": "93616ed547c2548f9a554fcc4185e5b4a33736d27dedbe3a7449d88db0506801",
   "summary": {
-    "batch_count": 268,
+    "batch_count": 269,
     "classification": "FAILED_FORWARD_EDGE_CERTIFICATION",
-    "copy_audited_batch_count": 268,
-    "copy_audited_launches": 804000,
+    "copy_audited_batch_count": 269,
+    "copy_audited_launches": 807000,
     "direct_copy_both_won": 87,
     "direct_copy_closed_positions": 574,
     "direct_copy_decisions": 592,
@@ -79218,7 +79348,7 @@
     "direct_copy_net_win_rate": 0.16376306620209058,
     "direct_copy_profit_factor": 0.24816111312403968,
     "direct_copy_trade_capture": 0.8503703703703703,
-    "direct_copy_trade_rate_per_launch": 0.0007139303482587065,
+    "direct_copy_trade_rate_per_launch": 0.000711276332094176,
     "direct_copy_wilson_95_high": 0.19625389006288455,
     "direct_copy_wilson_95_low": 0.13574281230634275,
     "direct_copy_wilson_half_width": 0.0302555388782709,
@@ -79227,39 +79357,39 @@
     "e4_historical_exact_positions": 258,
     "e4_historical_net_profit_factor": 4.92,
     "e4_historical_net_win_rate": 0.6007751937984496,
-    "gambit_closed_positions": 753,
-    "gambit_losers_within_5s": 0.8573692551505546,
-    "gambit_losses": 631,
-    "gambit_median_entry_fdv_usd": 5058.894337065007,
-    "gambit_median_hold_ms": 1616.172764,
-    "gambit_net_pnl_sol": -1.7549828807359367,
-    "gambit_net_win_rate": 0.16201859229747675,
-    "gambit_profit_factor": 0.2913523104350844,
-    "gambit_trade_rate_per_launch": 0.0009365671641791045,
-    "gambit_wilson_95_high": 0.19004102234648532,
-    "gambit_wilson_95_low": 0.13742710975991276,
-    "gambit_wilson_half_width": 0.026306956293286277,
+    "gambit_closed_positions": 754,
+    "gambit_losers_within_5s": 0.8560126582278481,
+    "gambit_losses": 632,
+    "gambit_median_entry_fdv_usd": 5057.158861039743,
+    "gambit_median_hold_ms": 1619.1221605,
+    "gambit_net_pnl_sol": -1.757909481968501,
+    "gambit_net_win_rate": 0.16180371352785147,
+    "gambit_profit_factor": 0.29100841485858014,
+    "gambit_trade_rate_per_launch": 0.0009343246592317224,
+    "gambit_wilson_95_high": 0.1897935930077609,
+    "gambit_wilson_95_low": 0.1372424327150462,
+    "gambit_wilson_half_width": 0.026275580146357363,
     "gambit_wins": 122,
     "invariants_ok": true,
-    "non_copy_closed_positions": 179,
+    "non_copy_closed_positions": 180,
     "non_copy_family_counts": {
-      "v12_elite_creator_quality_launch": 15,
+      "v12_elite_creator_quality_launch": 16,
       "v12_proven_creator_quality_launch": 165
     },
-    "non_copy_losses": 151,
-    "non_copy_net_pnl_sol": -0.49889027501953837,
-    "non_copy_net_win_rate": 0.1564245810055866,
-    "non_copy_profit_factor": 0.3808988288503994,
+    "non_copy_losses": 152,
+    "non_copy_net_pnl_sol": -0.5018168762521027,
+    "non_copy_net_win_rate": 0.15555555555555556,
+    "non_copy_profit_factor": 0.37952049199519344,
     "non_copy_wins": 28,
     "same_window_e4_closed_positions": 676,
     "same_window_e4_net_pnl_sol": -113.29973196899998,
     "same_window_e4_net_win_rate": 0.6375739644970414,
-    "same_window_e4_trade_rate_per_launch": 0.0008407960199004975,
+    "same_window_e4_trade_rate_per_launch": 0.0008376703841387857,
     "same_window_e4_wilson_95_high": 0.6729392277066908,
     "same_window_e4_wilson_95_low": 0.6006539719823221,
     "same_window_e4_wins": 431,
     "sufficient_evidence": true,
-    "unique_launches_observed": 804000
+    "unique_launches_observed": 807000
   },
   "version": "e4-v12-forward-evidence-v2"
 }
