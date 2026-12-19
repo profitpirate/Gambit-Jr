@@ -2,9 +2,9 @@
 
 **Classification:** FAILED_FORWARD_EDGE_CERTIFICATION
 **Frozen strategy fingerprint:** `93616ed547c2548f9a554fcc4185e5b4a33736d27dedbe3a7449d88db0506801`
-**Independent batches:** 289
-**Copy-audited batches:** 289
-**Fresh launches:** 867000
+**Independent batches:** 290
+**Copy-audited batches:** 290
+**Fresh launches:** 870000
 
 ## Direct E4-copy cohort
 **Closed:** 574
@@ -20,17 +20,17 @@
 **Median fill drift:** 1314.069270315107 bps
 
 ## Non-copy V12 cohort
-**Closed:** 185
-**WR:** 15.14%
-**P&L:** -0.541366 SOL
-**PF:** 0.36182682105012576
-**Families:** {"v12_elite_creator_quality_launch": 21, "v12_proven_creator_quality_launch": 165}
+**Closed:** 188
+**WR:** 14.89%
+**P&L:** -0.549432 SOL
+**PF:** 0.3584186981210404
+**Families:** {"v12_elite_creator_quality_launch": 21, "v12_proven_creator_quality_launch": 168}
 
 ## All V12 positions (diagnostic only)
-**Closed:** 759
-**WR:** 16.07%
-**P&L:** -1.797458 SOL
-**PF:** 0.2864395059723317
+**Closed:** 762
+**WR:** 16.01%
+**P&L:** -1.805525 SOL
+**PF:** 0.2855251964009227
 
 ## Same-window E4
 **Closed:** 676
